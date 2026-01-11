@@ -1,7 +1,5 @@
-
-from pydantic import BaseModel
-
-
+from pydantic import BaseModel  #Pydantic is used to control, validate, and document data.
+#we need a separate calss of product for data validation and separate class of product for sqlalchemy
 class Product(BaseModel):
     id: int
     name: str
@@ -9,4 +7,3 @@ class Product(BaseModel):
     price: float
     quantity: int
 
-   
